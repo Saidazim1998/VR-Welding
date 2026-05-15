@@ -1,0 +1,193 @@
+/* =============================================
+   VR Welding — Analytics Result Panel
+   Matches TutorialPanel dark theme
+   ============================================= */
+
+.root {
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* ── PANEL ─────────────────────────────────── */
+.panel {
+    width: 560px;
+    background-color: rgb(42, 42, 42);
+    border-radius: 14px;
+    overflow: hidden;
+    border-width: 1px;
+    border-color: rgb(55, 55, 55);
+}
+
+/* ── SCORE HEADER ───────────────────────────── */
+.score-header {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(30, 30, 30);
+    padding: 18px 22px;
+}
+
+.score-badge {
+    width: 82px;
+    height: 82px;
+    border-radius: 41px;
+    border-width: 4px;
+    border-color: rgb(76, 175, 80);
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition-property: border-color;
+    transition-duration: 0.4s;
+}
+
+.score-value {
+    color: white;
+    font-size: 34px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: -4px;
+}
+
+.score-max {
+    color: rgb(130, 130, 130);
+    font-size: 14px;
+    -unity-text-align: middle-center;
+}
+
+.score-right {
+    flex-direction: column;
+    margin-left: 18px;
+    flex-grow: 1;
+}
+
+.grade-text {
+    color: rgb(76, 175, 80);
+    font-size: 28px;
+    -unity-font-style: bold;
+    transition-property: color;
+    transition-duration: 0.4s;
+}
+
+.panel-title {
+    color: rgb(255, 193, 7);
+    font-size: 14px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    margin-top: 6px;
+}
+
+/* ── DIVIDER ─────────────────────────────────── */
+.divider {
+    height: 1px;
+    background-color: rgb(50, 50, 50);
+}
+
+/* ── SECTION ─────────────────────────────────── */
+.section {
+    padding: 10px 20px 8px 20px;
+}
+
+.section-title {
+    color: rgb(255, 193, 7);
+    font-size: 14px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+/* ── STAT ROW ────────────────────────────────── */
+.stat-row {
+    flex-direction: row;
+    align-items: center;
+    padding: 4px 0;
+}
+
+.stat-label {
+    color: rgb(155, 155, 155);
+    font-size: 16px;
+    flex-grow: 1;
+}
+
+.stat-value {
+    color: white;
+    font-size: 16px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+    min-width: 80px;
+}
+
+/* ── SPEED COLORS ───────────────────────────── */
+.color-optimal { color: rgb(46, 210, 46);  }
+.color-slow    { color: rgb(235, 55, 55);  }
+.color-fast    { color: rgb(60, 120, 255); }
+.color-nodata  { color: rgb(120, 120, 120);}
+
+/* ── HEATMAP ─────────────────────────────────── */
+.heatmap-bar {
+    flex-direction: row;
+    height: 34px;
+    background-color: rgb(12, 12, 12);
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 7px;
+}
+
+.heat-seg {
+    flex-grow: 1;
+    height: 100%;
+}
+
+/* ── LEGEND ──────────────────────────────────── */
+.legend-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.legend-item {
+    flex-direction: row;
+    align-items: center;
+    margin-right: 14px;
+}
+
+.legend-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+    margin-right: 4px;
+    flex-shrink: 0;
+}
+
+.dot-optimal { background-color: rgb(46, 210, 46);  }
+.dot-slow    { background-color: rgb(235, 55, 55);  }
+.dot-fast    { background-color: rgb(60, 120, 255); }
+.dot-nodata  { background-color: rgb(80, 80, 80);   }
+
+.legend-label {
+    font-size: 13px;
+}
+
+/* ── CLOSE BUTTON ────────────────────────────── */
+.close-button {
+    background-color: rgb(255, 152, 0);
+    color: white;
+    font-size: 16px;
+    -unity-font-style: bold;
+    border-radius: 0;
+    padding: 15px 24px;
+    border-width: 0;
+    margin: 0;
+    -unity-text-align: middle-center;
+    transition-property: background-color;
+    transition-duration: 0.15s;
+    margin-top: 4px;
+}
+
+.close-button:hover {
+    background-color: rgb(255, 183, 77);
+}
+
+.close-button:active {
+    background-color: rgb(220, 120, 0);
+}

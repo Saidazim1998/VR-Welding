@@ -1,0 +1,44 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit%20Files/tutorialUSS.uss?fileID=7433441132597879392&amp;guid=b4f80f2436c9d0c4993c453d3640afdd&amp;type=3#tutorialUSS"/>
+    <ui:VisualElement name="root" class="root">
+        <ui:VisualElement name="start-panel" class="panel start-panel">
+            <ui:VisualElement class="start-icon-row">
+                <ui:Label text="🔧" class="start-icon"/>
+            </ui:VisualElement>
+            <ui:Label text="VR SVARKA QO’LLANMASI" class="start-title"/>
+            <ui:VisualElement class="divider"/>
+            <ui:VisualElement class="start-steps-list">
+                <ui:Label text="1 — WeldingPin va elektrodni oling" class="start-step-item"/>
+                <ui:Label text="2 — Elektrodni metallga yaqinlashtiring" class="start-step-item"/>
+                <ui:Label text="3 — Yoyni 3 soniya ushlab turing" class="start-step-item"/>
+                <ui:Label text="4 — Optimal tezlikda (50–80 mm/s) harakatlaning" class="start-step-item"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="start-footer">
+                <ui:Button name="start-button" text="BOSHLASH" class="start-button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="tutorial-panel" class="panel" style="display: none;">
+            <ui:VisualElement class="header">
+                <ui:Label name="step-counter" text="Step 1 / 5" class="step-counter"/>
+                <ui:VisualElement class="status-container">
+                    <ui:VisualElement name="status-dot" class="status-dot"/>
+                    <ui:Label name="status-text" text="Waiting" class="status-text"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="divider"/>
+            <ui:VisualElement class="content">
+                <ui:VisualElement class="instruction-wrapper">
+                    <ui:Label name="step-instruction" text="Payvandlash apparatini qo’lingizga oling." class="step-instruction"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="bottom">
+                <ui:VisualElement class="progress-track">
+                    <ui:VisualElement name="progress-fill" class="progress-fill"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="footer">
+                    <ui:Button name="next-button" text="NEXT" class="next-button"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,228 @@
+.root {
+    width: 1280px;
+    height: 720px;
+    justify-content: center;
+    align-items: center;
+}
+
+.panel {
+    width: 1280px;
+    height: 720px;
+    padding-top: 32px;
+    padding-right: 40px;
+    padding-bottom: 32px;
+    padding-left: 40px;
+    flex-direction: column;
+    background-color: rgba(18, 22, 30, 0.94);
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+}
+
+.header {
+    height: 44px;
+    min-height: 44px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.step-counter {
+    color: rgb(231, 173, 69);
+    font-size: 34px;
+    -unity-font-style: bold;
+}
+
+.status-container {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    min-width: 12px;
+    min-height: 12px;
+    margin-right: 8px;
+    background-color: rgb(255, 92, 92);
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.status-text {
+    color: rgb(240, 240, 240);
+    font-size: 22px;
+}
+
+.divider {
+    height: 1px;
+    min-height: 1px;
+    margin-top: 18px;
+    margin-bottom: 18px;
+    background-color: rgba(255, 255, 255, 0.08);
+    flex-shrink: 0;
+}
+
+.content {
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    padding-left: 56px;
+    padding-right: 56px;
+    overflow: hidden;
+}
+
+.instruction-wrapper {
+    width: 100%;
+    max-width: 980px;
+    height: 220px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.step-instruction {
+    max-width: 980px;
+    color: rgb(242, 242, 242);
+    font-size: 42px;
+    -unity-font-style: bold;
+    unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.bottom {
+    flex-shrink: 0;
+    margin-top: 8px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 10px;
+    min-height: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.progress-fill {
+    width: 20%;
+    height: 100%;
+    background-color: rgb(255, 148, 52);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.footer {
+    height: 86px;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin-top: 18px;
+}
+
+.next-button {
+    width: 220px;
+    height: 62px;
+    color: white;
+    font-size: 24px;
+    -unity-font-style: bold;
+    background-color: rgb(255, 145, 49);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.next-button:hover {
+    background-color: rgb(255, 160, 70);
+}
+
+.next-button:active {
+    background-color: rgb(225, 126, 38);
+}
+
+/* ── START PANEL ─────────────────────────────── */
+.start-panel {
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.start-icon-row {
+    margin-bottom: 10px;
+}
+
+.start-icon {
+    font-size: 64px;
+    -unity-text-align: middle-center;
+}
+
+.start-title {
+    color: rgb(231, 173, 69);
+    font-size: 44px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 4px;
+    letter-spacing: 2px;
+}
+
+.start-steps-list {
+    flex-grow: 1;
+    width: 100%;
+    margin-top: 18px;
+    margin-bottom: 18px;
+    padding-left: 32px;
+    padding-right: 32px;
+    justify-content: center;
+}
+
+.start-step-item {
+    color: rgb(210, 210, 210);
+    font-size: 30px;
+    margin-bottom: 12px;
+    -unity-text-align: middle-left;
+}
+
+.start-footer {
+    width: 100%;
+    align-items: center;
+    padding-bottom: 8px;
+    flex-shrink: 0;
+}
+
+.start-button {
+    width: 300px;
+    height: auto;
+    min-height: 80px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 24px;
+    padding-right: 24px;
+    color: white;
+    font-size: 28px;
+    -unity-font-style: bold;
+    background-color: rgb(46, 180, 80);
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    border-bottom-left-radius: 14px;
+    border-bottom-right-radius: 14px;
+    border-width: 0;
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.start-button:hover {
+    background-color: rgb(60, 200, 95);
+}
+
+.start-button:active {
+    background-color: rgb(35, 155, 65);
+}

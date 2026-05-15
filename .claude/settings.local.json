@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__coplay-mcp__list_game_objects_in_hierarchy",
+      "mcp__coplay-mcp__list_files",
+      "mcp__coplay-mcp__check_compile_errors",
+      "mcp__coplay-mcp__get_game_object_info",
+      "mcp__coplay-mcp__execute_script",
+      "mcp__coplay-mcp__read_file",
+      "mcp__coplay-mcp__get_unity_logs",
+      "mcp__coplay-mcp__capture_ui_canvas",
+      "mcp__coplay-mcp__delete_game_object",
+      "mcp__coplay-mcp__save_scene",
+      "Bash(del *)",
+      "Bash(xargs grep *)",
+      "Bash(xargs -I{} basename {})",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git config *)",
+      "Bash(Remove-Item \"E:\\\\UnityProjects\\\\Cunstruction\\\\.git\\\\index.lock\" -Force)"
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/MainUI.uss?fileID=7433441132597879392&amp;guid=c8247f378a7541245a4d7a2bb0427e13&amp;type=3#MainUI"/>
+    <ui:VisualElement name="ui-root" style="width: 100%; height: 100%; position: relative;">
+        <ui:VisualElement name="menu-root" class="panel-overlay" style="display: none;">
+            <ui:VisualElement class="panel-card menu-card">
+                <ui:Label text="MENYU" class="menu-title"/>
+                <ui:VisualElement class="menu-divider"/>
+                <ui:VisualElement class="grid">
+                    <ui:Button name="btn-tutorial" text="Qo&apos;llanma" class="menu-btn"/>
+                    <ui:Button name="btn-analytics" text="Analitika" class="menu-btn"/>
+                    <ui:Button name="btn-info" text="Ma&apos;lumot" class="menu-btn"/>
+                    <ui:Button name="btn-settings" text="Sozlamalar" class="menu-btn"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="analytics-root" class="panel-overlay" style="display: none;">
+            <ui:VisualElement name="analytics-panel" class="panel-card analytics-card">
+                <ui:VisualElement class="score-header">
+                    <ui:VisualElement name="score-badge" class="score-badge">
+                        <ui:Label name="score-value" text="—" class="score-value"/>
+                        <ui:Label text="/ 10" class="score-max"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="score-right">
+                        <ui:Label name="grade-text" text="—" class="grade-text"/>
+                        <ui:Label text="SVARKA NATIJASI" class="analytics-panel-title"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="divider"/>
+                <ui:VisualElement class="section">
+                    <ui:Label text="NATIJALAR" class="section-title"/>
+                    <ui:VisualElement class="stat-row">
+                        <ui:Label text="Svarka vaqti:" class="stat-label"/>
+                        <ui:Label name="weld-time" text="—" class="stat-value"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="stat-row">
+                        <ui:Label text="Masofa:" class="stat-label"/>
+                        <ui:Label name="distance" text="—" class="stat-value"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="stat-row">
+                        <ui:Label text="Qayta yoqish:" class="stat-label"/>
+                        <ui:Label name="arc-count" text="—" class="stat-value"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="divider"/>
+                <ui:VisualElement class="section">
+                    <ui:Label text="TEZLIK SIFATI" class="section-title"/>
+                    <ui:VisualElement class="stat-row">
+                        <ui:Label text="Optimal:" class="stat-label"/>
+                        <ui:Label name="optimal-pct" text="—" class="stat-value color-optimal"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="stat-row">
+                        <ui:Label text="Juda sekin:" class="stat-label"/>
+                        <ui:Label name="slow-pct" text="—" class="stat-value color-slow"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="stat-row">
+                        <ui:Label text="Juda tez:" class="stat-label"/>
+                        <ui:Label name="fast-pct" text="—" class="stat-value color-fast"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="divider"/>
+                <ui:VisualElement class="section">
+                    <ui:Label text="APPARAT PARAMETRLARI" class="section-title"/>
+                    <ui:VisualElement class="stat-row">
+                        <ui:Label text="Tok kuchi:" class="stat-label"/>
+                        <ui:Label name="amperage" text="—" class="stat-value"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="stat-row">
+                        <ui:Label text="Kuchlanish:" class="stat-label"/>
+                        <ui:Label name="voltage" text="—" class="stat-value"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="divider"/>
+                <ui:VisualElement class="section">
+                    <ui:Label text="TEZLIK XARITASI  ( 0 → 300 mm )" class="section-title"/>
+                    <ui:VisualElement name="heatmap-bar" class="heatmap-bar"/>
+                    <ui:VisualElement class="legend-row">
+                        <ui:VisualElement class="legend-item">
+                            <ui:VisualElement class="legend-dot dot-optimal"/>
+                            <ui:Label text="optimal" class="legend-label color-optimal"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="legend-item">
+                            <ui:VisualElement class="legend-dot dot-slow"/>
+                            <ui:Label text="sekin" class="legend-label color-slow"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="legend-item">
+                            <ui:VisualElement class="legend-dot dot-fast"/>
+                            <ui:Label text="tez" class="legend-label color-fast"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="legend-item">
+                            <ui:VisualElement class="legend-dot dot-nodata"/>
+                            <ui:Label text="ma&apos;lumot yo&apos;q" class="legend-label color-nodata"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="panel-footer">
+                    <ui:Button name="analytics-back"  text="← MENYU" class="back-button"/>
+                    <ui:Button name="analytics-close" text="YOPISH"   class="close-button"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="settings-root" class="panel-overlay" style="display: none;">
+            <ui:VisualElement name="settings-panel" class="panel-card settings-card">
+                <ui:VisualElement class="settings-header">
+                    <ui:VisualElement class="accent-bar"/>
+                    <ui:VisualElement class="settings-header-info">
+                        <ui:Label text="SOZLAMALAR" class="settings-panel-title"/>
+                        <ui:Label text="VR WELDING SIMULATOR" class="app-label"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="divider"/>
+                <ui:VisualElement class="body">
+                    <ui:VisualElement class="setting-row">
+                        <ui:VisualElement class="setting-label-group">
+                            <ui:Label text="🔊" class="setting-icon"/>
+                            <ui:Label text="Ovoz" class="setting-label"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="audio-toggle" class="toggle toggle--on">
+                            <ui:VisualElement name="toggle-thumb" class="toggle-thumb"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="row-divider"/>
+                    <ui:VisualElement class="setting-row">
+                        <ui:VisualElement class="setting-label-group">
+                            <ui:Label text="📖" class="setting-icon"/>
+                            <ui:Label text="Qo&apos;llanma: Qo&apos;lda o&apos;tish" class="setting-label"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="manual-toggle" class="toggle toggle--on">
+                            <ui:VisualElement name="toggle-thumb" class="toggle-thumb"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="row-divider"/>
+                    <ui:VisualElement class="setting-row setting-row--center">
+                        <ui:Button name="restart-button" text="⟳  QAYTADAN BOSHLASH" class="restart-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="divider"/>
+                <ui:VisualElement class="panel-footer">
+                    <ui:Button name="settings-back"  text="← MENYU" class="back-button"/>
+                    <ui:Button name="settings-close" text="YOPISH"   class="close-button"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="tutorial-select-root" class="panel-overlay" style="display: none;">
+            <ui:VisualElement class="panel-card tut-select-card">
+                <ui:Label text="QO&apos;LLANMA TANLANG" class="menu-title"/>
+                <ui:VisualElement class="menu-divider"/>
+                <ui:VisualElement class="tut-select-grid">
+                    <ui:Button name="btn-welding-select" text="🔧  Welding Quality" class="tut-select-btn"/>
+                    <ui:Button name="btn-pipe-select"    text="🔩  Pipe Repair"     class="tut-select-btn"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="panel-footer">
+                    <ui:Button name="tut-select-back" text="← MENYU" class="back-button"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="tutorial-root" class="panel-overlay" style="display: none;">
+            <ui:VisualElement class="tut-card">
+                <ui:VisualElement name="start-panel" class="tut-card start-panel-mod" style="position: absolute; left: 0; top: 0;">
+                    <ui:VisualElement class="start-icon-row">
+                        <ui:Label name="start-icon" text="🔧" class="start-icon"/>
+                    </ui:VisualElement>
+                    <ui:Label name="start-title" text="VR SVARKA QO&apos;LLANMASI" class="start-title"/>
+                    <ui:VisualElement class="tut-divider"/>
+                    <ui:Label name="start-desc" text="" class="start-desc"/>
+                    <ui:VisualElement class="start-footer">
+                        <ui:Button name="tutorial-back-start" text="← ORQAGA" class="back-button" style="width:200px; border-radius:14px; border-right-width:0; margin-right:16px;"/>
+                        <ui:Button name="start-button"        text="BOSHLASH" class="start-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="tutorial-panel" class="tut-card" style="position: absolute; left: 0; top: 0; display: none;">
+                    <ui:VisualElement class="tut-header">
+                        <ui:Label name="step-counter" text="Step 1 / 5" class="step-counter"/>
+                        <ui:VisualElement class="status-container">
+                            <ui:VisualElement name="status-dot" class="status-dot"/>
+                            <ui:Label name="status-text" text="Waiting" class="status-text"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="tut-divider"/>
+                    <ui:VisualElement class="content">
+                        <ui:VisualElement class="instruction-wrapper">
+                            <ui:Label name="step-instruction" text="Payvandlash apparatini qo&apos;lingizga oling." class="step-instruction"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="bottom">
+                        <ui:VisualElement class="progress-track">
+                            <ui:VisualElement name="progress-fill" class="progress-fill"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="tut-footer">
+                            <ui:Button name="tutorial-back-step" text="← MENYU" class="back-button" style="width:200px; border-radius:12px; border-right-width:0; margin-right:auto;"/>
+                            <ui:Button name="next-button"        text="NEXT"    class="next-button"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

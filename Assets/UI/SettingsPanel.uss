@@ -1,0 +1,185 @@
+.root {
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.panel {
+    width: 520px;
+    background-color: rgb(42, 42, 42);
+    border-radius: 14px;
+    overflow: hidden;
+    border-width: 1px;
+    border-color: rgb(55, 55, 55);
+}
+
+.header {
+    flex-direction: row;
+    align-items: stretch;
+    background-color: rgb(30, 30, 30);
+}
+
+.accent-bar {
+    width: 5px;
+    background-color: rgb(255, 193, 7);
+    flex-shrink: 0;
+}
+
+.header-info {
+    flex-direction: column;
+    padding: 14px 20px;
+    flex-grow: 1;
+}
+
+.panel-title {
+    color: rgb(255, 193, 7);
+    font-size: 22px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+}
+
+.app-label {
+    color: rgb(100, 100, 100);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 2px;
+    display: flex;
+}
+
+.divider {
+    height: 1px;
+    background-color: rgb(50, 50, 50);
+}
+
+.row-divider {
+    height: 1px;
+    background-color: rgb(48, 48, 48);
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.body {
+    padding: 8px 0;
+}
+
+.setting-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 24px;
+}
+
+.setting-row--center {
+    justify-content: center;
+    padding: 20px 24px;
+}
+
+.setting-label-group {
+    flex-direction: row;
+    align-items: center;
+}
+
+.setting-icon {
+    font-size: 20px;
+    margin-right: 12px;
+    width: 28px;
+    -unity-text-align: middle-center;
+}
+
+.setting-label {
+    color: rgb(220, 220, 220);
+    font-size: 17px;
+}
+
+.toggle {
+    width: 52px;
+    height: 28px;
+    border-radius: 14px;
+    background-color: rgb(60, 60, 60);
+    border-width: 1px;
+    border-color: rgb(70, 70, 70);
+    justify-content: center;
+    transition-property: background-color;
+    transition-duration: 0.2s;
+}
+
+.toggle--on {
+    background-color: rgb(255, 152, 0);
+    border-color: rgb(255, 152, 0);
+}
+
+.toggle--off {
+    background-color: rgb(60, 60, 60);
+    border-color: rgb(70, 70, 70);
+}
+
+.toggle-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 3px;
+    transition-property: left;
+    transition-duration: 0.2s;
+}
+
+.toggle--on .toggle-thumb {
+    left: 28px;
+}
+
+.toggle--off .toggle-thumb {
+    left: 4px;
+}
+
+.restart-button {
+    background-color: rgb(42, 42, 42);
+    color: rgb(255, 193, 7);
+    font-size: 16px;
+    -unity-font-style: bold;
+    border-radius: 8px;
+    padding: 14px 32px;
+    border-width: 1px;
+    border-color: rgb(255, 193, 7);
+    letter-spacing: 1px;
+    -unity-text-align: middle-center;
+    transition-property: background-color, border-color;
+    transition-duration: 0.15s;
+    flex-grow: 1;
+}
+
+.restart-button:hover {
+    background-color: rgb(255, 193, 7);
+    color: rgb(30, 30, 30);
+    border-color: rgb(255, 193, 7);
+}
+
+.restart-button:active {
+    background-color: rgb(230, 160, 0);
+}
+
+.close-button {
+    background-color: rgb(255, 152, 0);
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    -unity-font-style: bold;
+    border-radius: 0;
+    padding: 16px 32px;
+    border-width: 0;
+    margin: 0;
+    letter-spacing: 1px;
+    align-self: stretch;
+    -unity-text-align: middle-center;
+    transition-property: background-color;
+    transition-duration: 0.15s;
+}
+
+.close-button:hover {
+    background-color: rgb(255, 183, 77);
+}
+
+.close-button:active {
+    background-color: rgb(230, 126, 0);
+}

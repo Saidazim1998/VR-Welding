@@ -1,0 +1,108 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/boshqa/LevelingUI.uss?fileID=7433441132597879392&amp;guid=7652848d0bda86e4d8b4f446600e9652&amp;type=3#LevelingUI"/>
+    <ui:VisualElement name="root" class="root">
+        <ui:VisualElement class="header">
+            <ui:Label text="TANK LEVELING SYSTEM" class="header-title"/>
+            <ui:Label name="status-label" text="● OFFLINE" class="status-offline"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="card">
+            <ui:Label text="PARAMETRLAR" class="card-title"/>
+            <ui:VisualElement class="slider-row">
+                <ui:Label text="Disk burchagi θ" class="slider-label"/>
+                <ui:Slider name="disk-angle-slider" low-value="-90" high-value="90" value="0" class="slider"/>
+                <ui:Label name="disk-angle-val" text="0°" class="slider-value"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="slider-row">
+                <ui:Label text="R — disk pin (mm)" class="slider-label"/>
+                <ui:Slider name="r-slider" low-value="20" high-value="150" value="80" class="slider"/>
+                <ui:Label name="r-val" text="80 mm" class="slider-value"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="slider-row">
+                <ui:Label text="L — uzunlik (mm)" class="slider-label"/>
+                <ui:Slider name="l-slider" low-value="400" high-value="1500" value="800" class="slider"/>
+                <ui:Label name="l-val" text="800 mm" class="slider-value"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="slider-row">
+                <ui:Label text="W — kenglik (mm)" class="slider-label"/>
+                <ui:Slider name="w-slider" low-value="400" high-value="1500" value="900" class="slider"/>
+                <ui:Label name="w-val" text="900 mm" class="slider-value"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="results-row">
+            <ui:VisualElement class="result-card">
+                <ui:Label text="TRUBA BALANDLIGI" class="result-label"/>
+                <ui:Label name="h-val" text="0.0" class="result-value"/>
+                <ui:Label text="mm" class="result-unit"/>
+                <ui:Label text="h = R × sin(θ)" class="result-formula"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="result-card result-card-accent">
+                <ui:Label text="PITCH" class="result-label"/>
+                <ui:Label name="pitch-val" text="0.00" class="result-value result-value-accent"/>
+                <ui:Label text="daraja" class="result-unit"/>
+                <ui:Label text="atan(h / L)" class="result-formula"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="result-card result-card-accent">
+                <ui:Label text="ROLL" class="result-label"/>
+                <ui:Label name="roll-val" text="0.00" class="result-value result-value-accent"/>
+                <ui:Label text="daraja" class="result-unit"/>
+                <ui:Label text="atan(h / W)" class="result-formula"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="card">
+            <ui:Label text="REDUKTOR VA MOTOR HISOB" class="card-title"/>
+            <ui:VisualElement class="gear-row">
+                <ui:VisualElement class="gear-input-group">
+                    <ui:Label text="Reduktor 1 nisbati" class="gear-label"/>
+                    <ui:VisualElement class="gear-input-row">
+                        <ui:Label text="1 ×" class="gear-prefix"/>
+                        <ui:IntegerField name="g1-field" value="20" class="gear-field"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="gear-divider"/>
+                <ui:VisualElement class="gear-input-group">
+                    <ui:Label text="Reduktor 2 nisbati" class="gear-label"/>
+                    <ui:VisualElement class="gear-input-row">
+                        <ui:Label text="1 ×" class="gear-prefix"/>
+                        <ui:IntegerField name="g2-field" value="15" class="gear-field"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="formula-box">
+                <ui:VisualElement class="formula-line">
+                    <ui:Label text="Umumiy nisbat = G1 × G2 =" class="formula-text"/>
+                    <ui:Label name="total-ratio" text="300" class="formula-highlight"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="formula-line">
+                    <ui:Label text="Motor aylanishi =" class="formula-text"/>
+                    <ui:Label name="motor-rot" text="0.0" class="formula-highlight"/>
+                    <ui:Label text="marta" class="formula-text"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="formula-line">
+                    <ui:Label text="Encoder count (10000/rev) =" class="formula-text"/>
+                    <ui:Label name="enc-count" text="0" class="formula-highlight"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="card card-dark">
+            <ui:Label text="MAKSIMAL DIAPAZON" class="card-title"/>
+            <ui:VisualElement class="range-row">
+                <ui:VisualElement class="range-item">
+                    <ui:Label text="Pitch max" class="range-label"/>
+                    <ui:Label name="pitch-max" text="±5.71°" class="range-value"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="range-item">
+                    <ui:Label text="Roll max" class="range-label"/>
+                    <ui:Label name="roll-max" text="±5.08°" class="range-value"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="range-item">
+                    <ui:Label text="Motor max (90°)" class="range-label"/>
+                    <ui:Label name="motor-max" text="75.0 marta" class="range-value"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="range-item">
+                    <ui:Label text="Count max" class="range-label"/>
+                    <ui:Label name="count-max" text="750,000" class="range-value"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

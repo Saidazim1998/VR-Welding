@@ -1,0 +1,67 @@
+.root {
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.panel {
+    width: 516px;
+    background-color: rgb(42, 42, 42);
+    border-radius: 16px;
+    border-width: 1px;
+    border-color: rgb(55, 55, 55);
+    padding: 24px;
+}
+
+.menu-title {
+    color: rgb(255, 193, 7);
+    font-size: 24px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    -unity-text-align: middle-center;
+    margin-bottom: 16px;
+}
+
+.divider {
+    height: 1px;
+    background-color: rgb(55, 55, 55);
+    margin-bottom: 20px;
+}
+
+.grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.menu-btn {
+    width: 46%;
+    height: 100px;
+    margin-bottom: 16px;
+    background-color: rgb(255, 155, 7);
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    -unity-font-style: bold;
+    border-radius: 12px;
+    border-width: 1px;
+    border-color: rgb(70, 70, 70);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    transition-property: background-color, border-color;
+    transition-duration: 0.15s;
+}
+
+.menu-btn:hover {
+    background-color: rgb(50, 50, 50);
+    border-color: rgb(255, 193, 7);
+    color: rgb(255, 255, 255);
+    scale: 1.1 1.1 1.1;
+}
+
+.menu-btn:active {
+    background-color: rgb(255, 152, 0);
+    border-color: rgb(255, 152, 0);
+    color: rgb(255, 255, 255);
+}

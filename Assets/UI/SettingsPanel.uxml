@@ -1,0 +1,42 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/SettingsPanel.uss?fileID=7433441132597879392&amp;guid=cf97eca7b65403f4cb995d90e52dee39&amp;type=3#SettingsPanel"/>
+    <ui:VisualElement name="root" class="root" style="display: flex;">
+        <ui:VisualElement name="settings-panel" class="panel">
+            <ui:VisualElement class="header">
+                <ui:VisualElement class="accent-bar"/>
+                <ui:VisualElement class="header-info">
+                    <ui:Label text="SOZLAMALAR" class="panel-title"/>
+                    <ui:Label text="VR WELDING SIMULATOR" class="app-label"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="divider"/>
+            <ui:VisualElement class="body">
+                <ui:VisualElement class="setting-row">
+                    <ui:VisualElement class="setting-label-group">
+                        <ui:Label text="🔊" class="setting-icon"/>
+                        <ui:Label text="Ovoz" class="setting-label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="audio-toggle" class="toggle toggle--on">
+                        <ui:VisualElement name="toggle-thumb" class="toggle-thumb"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="row-divider"/>
+                <ui:VisualElement class="setting-row">
+                    <ui:VisualElement class="setting-label-group">
+                        <ui:Label text="📖" class="setting-icon"/>
+                        <ui:Label text="Qo&apos;llanma: Qo&apos;lda o&apos;tish" class="setting-label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="manual-toggle" class="toggle toggle--on">
+                        <ui:VisualElement name="toggle-thumb" class="toggle-thumb"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="row-divider"/>
+                <ui:VisualElement class="setting-row setting-row--center">
+                    <ui:Button name="restart-button" text="⟳  QAYTADAN BOSHLASH" class="restart-button"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="divider"/>
+            <ui:Button name="close-button" text="YOPISH" class="close-button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

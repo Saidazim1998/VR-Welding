@@ -1,0 +1,102 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/AnalyticsPanel.uss"/>
+    <ui:VisualElement name="root" class="root">
+        <ui:VisualElement name="panel" class="panel">
+
+            <!-- ── SCORE HEADER ─────────────────── -->
+            <ui:VisualElement class="score-header">
+                <ui:VisualElement name="score-badge" class="score-badge">
+                    <ui:Label name="score-value" text="—" class="score-value"/>
+                    <ui:Label class="score-max" text="/ 10"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="score-right">
+                    <ui:Label name="grade-text" text="—" class="grade-text"/>
+                    <ui:Label class="panel-title" text="SVARKA NATIJASI"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="divider"/>
+
+            <!-- ── NATIJALAR ─────────────────────── -->
+            <ui:VisualElement class="section">
+                <ui:Label class="section-title" text="NATIJALAR"/>
+                <ui:VisualElement class="stat-row">
+                    <ui:Label class="stat-label" text="Svarka vaqti:"/>
+                    <ui:Label name="weld-time" text="—" class="stat-value"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="stat-row">
+                    <ui:Label class="stat-label" text="Masofa:"/>
+                    <ui:Label name="distance" text="—" class="stat-value"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="stat-row">
+                    <ui:Label class="stat-label" text="Qayta yoqish:"/>
+                    <ui:Label name="arc-count" text="—" class="stat-value"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="divider"/>
+
+            <!-- ── TEZLIK SIFATI ─────────────────── -->
+            <ui:VisualElement class="section">
+                <ui:Label class="section-title" text="TEZLIK SIFATI"/>
+                <ui:VisualElement class="stat-row">
+                    <ui:Label class="stat-label" text="Optimal:"/>
+                    <ui:Label name="optimal-pct" text="—" class="stat-value color-optimal"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="stat-row">
+                    <ui:Label class="stat-label" text="Juda sekin:"/>
+                    <ui:Label name="slow-pct" text="—" class="stat-value color-slow"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="stat-row">
+                    <ui:Label class="stat-label" text="Juda tez:"/>
+                    <ui:Label name="fast-pct" text="—" class="stat-value color-fast"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="divider"/>
+
+            <!-- ── APPARAT ───────────────────────── -->
+            <ui:VisualElement class="section">
+                <ui:Label class="section-title" text="APPARAT PARAMETRLARI"/>
+                <ui:VisualElement class="stat-row">
+                    <ui:Label class="stat-label" text="Tok kuchi:"/>
+                    <ui:Label name="amperage" text="—" class="stat-value"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="stat-row">
+                    <ui:Label class="stat-label" text="Kuchlanish:"/>
+                    <ui:Label name="voltage" text="—" class="stat-value"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="divider"/>
+
+            <!-- ── TEZLIK XARITASI ───────────────── -->
+            <ui:VisualElement class="section">
+                <ui:Label class="section-title" text="TEZLIK XARITASI  ( 0 → 300 mm )"/>
+                <ui:VisualElement name="heatmap-bar" class="heatmap-bar"/>
+                <ui:VisualElement class="legend-row">
+                    <ui:VisualElement class="legend-item">
+                        <ui:VisualElement class="legend-dot dot-optimal"/>
+                        <ui:Label text="optimal" class="legend-label color-optimal"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="legend-item">
+                        <ui:VisualElement class="legend-dot dot-slow"/>
+                        <ui:Label text="sekin" class="legend-label color-slow"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="legend-item">
+                        <ui:VisualElement class="legend-dot dot-fast"/>
+                        <ui:Label text="tez" class="legend-label color-fast"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="legend-item">
+                        <ui:VisualElement class="legend-dot dot-nodata"/>
+                        <ui:Label text="ma'lumot yo'q" class="legend-label color-nodata"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- ── YOPISH ────────────────────────── -->
+            <ui:Button name="close-button" text="YOPISH" class="close-button"/>
+
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

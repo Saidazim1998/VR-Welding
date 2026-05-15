@@ -1,0 +1,634 @@
+/* ═══════════════════════════════════════════════
+   MainUI.uss — bitta unified stylesheet
+   Barcha 4 panel: Menu, Analytics, Settings, Tutorial
+   ═══════════════════════════════════════════════ */
+
+/* ── SHARED BASE ─────────────────────────────── */
+
+/* Full-screen panel wrapper (display toggled per panel) */
+.panel-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Common dark card — width set via panel-specific class */
+.panel-card {
+    background-color: rgb(42, 42, 42);
+    border-radius: 14px;
+    overflow: hidden;
+    border-width: 1px;
+    border-color: rgb(55, 55, 55);
+}
+
+.menu-card        { width: 516px; }
+.analytics-card   { width: 560px; }
+.settings-card    { width: 520px; }
+.tut-select-card  { width: 560px; }
+
+/* Divider line */
+.divider {
+    height: 1px;
+    background-color: rgb(50, 50, 50);
+}
+
+/* Footer row: back + close buttons yonma-yon */
+.panel-footer {
+    flex-direction: row;
+}
+
+/* Back to menu button */
+.back-button {
+    flex-grow: 1;
+    background-color: rgb(50, 50, 50);
+    color: rgb(180, 180, 180);
+    font-size: 16px;
+    -unity-font-style: bold;
+    border-radius: 0;
+    padding: 15px 20px;
+    border-width: 0;
+    border-right-width: 1px;
+    border-right-color: rgb(70, 70, 70);
+    -unity-text-align: middle-center;
+    transition-property: background-color, color;
+    transition-duration: 0.15s;
+}
+.back-button:hover  { background-color: rgb(75, 75, 75); color: rgb(255, 255, 255); }
+.back-button:active { background-color: rgb(35, 35, 35); }
+
+/* Close button when inside panel-footer — fills remaining space */
+.panel-footer .close-button {
+    flex-grow: 1;
+    align-self: auto;
+}
+
+/* Shared close button */
+.close-button {
+    background-color: rgb(255, 152, 0);
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    -unity-font-style: bold;
+    border-radius: 0;
+    padding: 16px 32px;
+    border-width: 0;
+    margin: 0;
+    align-self: stretch;
+    -unity-text-align: middle-center;
+    transition-property: background-color;
+    transition-duration: 0.15s;
+}
+.close-button:hover  { background-color: rgb(255, 183, 77); }
+.close-button:active { background-color: rgb(230, 126, 0);  }
+
+/* ═══════════════════════════════════════════════
+   MENU
+   ═══════════════════════════════════════════════ */
+
+.menu-title {
+    color: rgb(255, 193, 7);
+    font-size: 24px;
+    -unity-font-style: bold;
+    letter-spacing: 3px;
+    -unity-text-align: middle-center;
+    margin-bottom: 16px;
+    padding: 24px 24px 0 24px;
+}
+
+.menu-divider {
+    height: 1px;
+    background-color: rgb(55, 55, 55);
+    margin-bottom: 20px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+
+.grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 24px 24px 24px;
+}
+
+.menu-btn {
+    width: 46%;
+    height: 100px;
+    margin-bottom: 16px;
+    background-color: rgb(255, 155, 7);
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    -unity-font-style: bold;
+    border-radius: 12px;
+    border-width: 1px;
+    border-color: rgb(70, 70, 70);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    transition-property: background-color, border-color;
+    transition-duration: 0.15s;
+}
+.menu-btn:hover {
+    background-color: rgb(50, 50, 50);
+    border-color: rgb(255, 193, 7);
+    color: rgb(255, 255, 255);
+}
+.menu-btn:active {
+    background-color: rgb(255, 152, 0);
+    border-color: rgb(255, 152, 0);
+    color: rgb(255, 255, 255);
+}
+
+/* ═══════════════════════════════════════════════
+   ANALYTICS
+   ═══════════════════════════════════════════════ */
+
+.score-header {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(30, 30, 30);
+    padding: 18px 22px;
+}
+
+.score-badge {
+    width: 82px;
+    height: 82px;
+    border-radius: 41px;
+    border-width: 4px;
+    border-color: rgb(76, 175, 80);
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition-property: border-color;
+    transition-duration: 0.4s;
+}
+
+.score-value {
+    color: white;
+    font-size: 34px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: -4px;
+}
+
+.score-max {
+    color: rgb(130, 130, 130);
+    font-size: 14px;
+    -unity-text-align: middle-center;
+}
+
+.score-right {
+    flex-direction: column;
+    margin-left: 18px;
+    flex-grow: 1;
+}
+
+.grade-text {
+    color: rgb(76, 175, 80);
+    font-size: 28px;
+    -unity-font-style: bold;
+    transition-property: color;
+    transition-duration: 0.4s;
+}
+
+.analytics-panel-title {
+    color: rgb(255, 193, 7);
+    font-size: 14px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    margin-top: 6px;
+}
+
+.section {
+    padding: 10px 20px 8px 20px;
+}
+
+.section-title {
+    color: rgb(255, 193, 7);
+    font-size: 14px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.stat-row {
+    flex-direction: row;
+    align-items: center;
+    padding: 4px 0;
+}
+
+.stat-label {
+    color: rgb(155, 155, 155);
+    font-size: 16px;
+    flex-grow: 1;
+}
+
+.stat-value {
+    color: white;
+    font-size: 16px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-right;
+    min-width: 80px;
+}
+
+.color-optimal { color: rgb(46, 210, 46);   }
+.color-slow    { color: rgb(235, 55, 55);   }
+.color-fast    { color: rgb(60, 120, 255);  }
+.color-nodata  { color: rgb(120, 120, 120); }
+
+.heatmap-bar {
+    flex-direction: row;
+    height: 34px;
+    background-color: rgb(12, 12, 12);
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 7px;
+}
+
+.heat-seg {
+    flex-grow: 1;
+    height: 100%;
+}
+
+.legend-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.legend-item {
+    flex-direction: row;
+    align-items: center;
+    margin-right: 14px;
+}
+
+.legend-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+    margin-right: 4px;
+    flex-shrink: 0;
+}
+
+.dot-optimal { background-color: rgb(46, 210, 46);  }
+.dot-slow    { background-color: rgb(235, 55, 55);  }
+.dot-fast    { background-color: rgb(60, 120, 255); }
+.dot-nodata  { background-color: rgb(80, 80, 80);   }
+
+.legend-label { font-size: 13px; }
+
+/* ═══════════════════════════════════════════════
+   SETTINGS
+   ═══════════════════════════════════════════════ */
+
+.settings-header {
+    flex-direction: row;
+    align-items: stretch;
+    background-color: rgb(30, 30, 30);
+}
+
+.accent-bar {
+    width: 5px;
+    background-color: rgb(255, 193, 7);
+    flex-shrink: 0;
+}
+
+.settings-header-info {
+    flex-direction: column;
+    padding: 14px 20px;
+    flex-grow: 1;
+}
+
+.settings-panel-title {
+    color: rgb(255, 193, 7);
+    font-size: 22px;
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+}
+
+.app-label {
+    color: rgb(100, 100, 100);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 2px;
+}
+
+.row-divider {
+    height: 1px;
+    background-color: rgb(48, 48, 48);
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.body {
+    padding: 8px 0;
+}
+
+.setting-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 24px;
+}
+
+.setting-row--center {
+    justify-content: center;
+    padding: 20px 24px;
+}
+
+.setting-label-group {
+    flex-direction: row;
+    align-items: center;
+}
+
+.setting-icon {
+    font-size: 20px;
+    margin-right: 12px;
+    width: 28px;
+    -unity-text-align: middle-center;
+}
+
+.setting-label {
+    color: rgb(220, 220, 220);
+    font-size: 17px;
+}
+
+.toggle {
+    width: 52px;
+    height: 28px;
+    border-radius: 14px;
+    background-color: rgb(60, 60, 60);
+    border-width: 1px;
+    border-color: rgb(70, 70, 70);
+    justify-content: center;
+    transition-property: background-color;
+    transition-duration: 0.2s;
+}
+
+.toggle--on  { background-color: rgb(255, 152, 0); border-color: rgb(255, 152, 0); }
+.toggle--off { background-color: rgb(60, 60, 60);  border-color: rgb(70, 70, 70);  }
+
+.toggle-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 3px;
+    transition-property: left;
+    transition-duration: 0.2s;
+}
+
+.toggle--on  .toggle-thumb { left: 28px; }
+.toggle--off .toggle-thumb { left: 4px;  }
+
+.restart-button {
+    background-color: rgb(42, 42, 42);
+    color: rgb(255, 193, 7);
+    font-size: 16px;
+    -unity-font-style: bold;
+    border-radius: 8px;
+    padding: 14px 32px;
+    border-width: 1px;
+    border-color: rgb(255, 193, 7);
+    letter-spacing: 1px;
+    -unity-text-align: middle-center;
+    transition-property: background-color, border-color;
+    transition-duration: 0.15s;
+    flex-grow: 1;
+}
+.restart-button:hover  { background-color: rgb(255, 193, 7); color: rgb(30, 30, 30); }
+.restart-button:active { background-color: rgb(230, 160, 0); }
+
+/* ═══════════════════════════════════════════════
+   TUTORIAL
+   ═══════════════════════════════════════════════ */
+
+.tut-card {
+    width: 1280px;
+    height: 720px;
+    padding: 32px 40px;
+    flex-direction: column;
+    background-color: rgba(18, 22, 30, 0.94);
+    border-radius: 24px;
+}
+
+.tut-header {
+    height: 44px;
+    min-height: 44px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.step-counter {
+    color: rgb(231, 173, 69);
+    font-size: 34px;
+    -unity-font-style: bold;
+}
+
+.status-container {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    min-width: 12px;
+    min-height: 12px;
+    margin-right: 8px;
+    background-color: rgb(255, 92, 92);
+    border-radius: 6px;
+}
+
+.status-text {
+    color: rgb(240, 240, 240);
+    font-size: 22px;
+}
+
+.tut-divider {
+    height: 1px;
+    min-height: 1px;
+    margin-top: 18px;
+    margin-bottom: 18px;
+    background-color: rgba(255, 255, 255, 0.08);
+    flex-shrink: 0;
+}
+
+.content {
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    padding-left: 56px;
+    padding-right: 56px;
+    overflow: hidden;
+}
+
+.instruction-wrapper {
+    width: 100%;
+    max-width: 980px;
+    height: 220px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.step-instruction {
+    max-width: 980px;
+    color: rgb(242, 242, 242);
+    font-size: 42px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.bottom {
+    flex-shrink: 0;
+    margin-top: 8px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 10px;
+    min-height: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+}
+
+.progress-fill {
+    width: 20%;
+    height: 100%;
+    background-color: rgb(255, 148, 52);
+    border-radius: 5px;
+}
+
+.tut-footer {
+    height: 86px;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin-top: 18px;
+}
+
+.next-button {
+    width: 220px;
+    height: 62px;
+    font-size: 24px;
+    -unity-font-style: bold;
+    border-radius: 12px;
+    border-width: 0;
+    transition-property: background-color, color;
+    transition-duration: 0.2s;
+    /* disabled holat (default) */
+    background-color: rgb(60, 60, 60);
+    color: rgb(110, 110, 110);
+}
+.next-button:enabled              { background-color: rgb(46, 180, 80);  color: white; }
+.next-button:enabled:hover        { background-color: rgb(60, 200, 95);  color: white; }
+.next-button:enabled:active       { background-color: rgb(35, 155, 65);  color: white; }
+.next-button:disabled             { background-color: rgb(60, 60, 60);   color: rgb(110, 110, 110); }
+
+/* ── Tutorial Start Panel ─ */
+.start-panel-mod {
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.start-icon-row  { margin-bottom: 10px; }
+
+.start-icon {
+    font-size: 64px;
+    -unity-text-align: middle-center;
+}
+
+.start-title {
+    color: rgb(231, 173, 69);
+    font-size: 44px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-bottom: 4px;
+    letter-spacing: 2px;
+}
+
+.start-steps-list {
+    flex-grow: 1;
+    width: 100%;
+    margin-top: 18px;
+    margin-bottom: 18px;
+    padding-left: 32px;
+    padding-right: 32px;
+    justify-content: center;
+}
+
+.start-step-item {
+    color: rgb(210, 210, 210);
+    font-size: 30px;
+    margin-bottom: 12px;
+    -unity-text-align: middle-left;
+}
+
+.start-footer {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 8px;
+    flex-shrink: 0;
+}
+
+.start-button {
+    width: 300px;
+    min-height: 80px;
+    padding: 16px 24px;
+    color: white;
+    font-size: 28px;
+    -unity-font-style: bold;
+    background-color: rgb(46, 180, 80);
+    border-radius: 14px;
+    border-width: 0;
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+.start-button:hover  { background-color: rgb(60, 200, 95);  }
+.start-button:active { background-color: rgb(35, 155, 65);  }
+
+/* ── Tutorial Start — dynamic description ─ */
+.start-desc {
+    flex-grow: 1;
+    color: rgb(200, 200, 200);
+    font-size: 28px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    padding-left: 48px;
+    padding-right: 48px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+/* ── Tutorial Select Panel ─────────────────── */
+.tut-select-grid {
+    flex-direction: column;
+    padding: 8px 24px 24px 24px;
+}
+
+.tut-select-btn {
+    width: 100%;
+    height: 90px;
+    margin-bottom: 14px;
+    background-color: rgb(38, 38, 38);
+    color: rgb(230, 230, 230);
+    font-size: 22px;
+    -unity-font-style: bold;
+    border-radius: 12px;
+    border-width: 1px;
+    border-color: rgb(70, 70, 70);
+    -unity-text-align: middle-center;
+    transition-property: background-color, border-color;
+    transition-duration: 0.15s;
+}
+.tut-select-btn:hover  { background-color: rgb(55, 55, 55);  border-color: rgb(255, 193, 7); color: rgb(255, 255, 255); }
+.tut-select-btn:active { background-color: rgb(255, 152, 0); border-color: rgb(255, 152, 0); color: rgb(255, 255, 255); }
+
